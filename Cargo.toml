@@ -1,0 +1,27 @@
+[package]
+name = "tar-inspect"
+version = "0.1.0"
+edition = "2021"
+description = "Inspect tar and tar.gz archives without extracting them: list, search, stat, cat"
+license = "MIT"
+repository = "https://github.com/sen-ltd/tar-inspect"
+
+[[bin]]
+name = "tar-inspect"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tar = "0.4"
+flate2 = "1"
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "z"
+panic = "abort"
