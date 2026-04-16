@@ -85,3 +85,10 @@ at test time and run the real binary against them — no binary fixtures in git.
 ## License
 
 MIT — see `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/tar-inspect/
+- 📝 dev.to: https://dev.to/sendotltd/writing-a-tar-inspector-in-rust-with-three-dependencies-b44
+<!-- /sen-publish:links -->
